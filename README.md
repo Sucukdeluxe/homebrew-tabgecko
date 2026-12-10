@@ -1,0 +1,52 @@
+# Homebrew Tap for TabGecko
+
+Official Homebrew Cask tap for **[TabGecko](https://tabgecko.com)** on macOS (Apple Silicon, macOS 13 Ventura or newer).
+
+## Install
+
+```bash
+brew install --cask sucukdeluxe/tabgecko/tabgecko
+```
+
+Or tap first:
+
+```bash
+brew tap sucukdeluxe/tabgecko
+brew install --cask tabgecko
+```
+
+## Upgrade
+
+```bash
+brew upgrade --cask tabgecko
+```
+
+## Uninstall
+
+```bash
+brew uninstall --cask tabgecko
+```
+
+To also remove local application data and preferences:
+
+```bash
+brew uninstall --cask --zap tabgecko
+```
+
+## First Launch Note
+
+The macOS build is not currently Apple-notarized. If macOS Gatekeeper blocks the first launch, allow it under **System Settings -> Privacy & Security** or run:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/TabGecko.app
+```
+
+Browser kernels (Chromium and Firefox) are downloaded and verified inside TabGecko after launch.
+
+## Links
+
+- Website: https://tabgecko.com
+- Documentation: https://tabgecko.com/documentation/
+- Releases & SHA256SUMS: https://github.com/Sucukdeluxe/tabgecko-releases
+- MCP Server & Bridge: https://github.com/Sucukdeluxe/tabgecko-mcp
+- SDKs & OpenAPI: https://github.com/Sucukdeluxe/tabgecko-sdk
