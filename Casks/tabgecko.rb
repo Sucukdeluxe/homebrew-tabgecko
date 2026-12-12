@@ -1,6 +1,6 @@
 cask "tabgecko" do
-  version "0.7.15"
-  sha256 "51ab6f14278463cb2df84139d735f239d59eda4cc5c163c6e7350d4407818993"
+  version "0.7.16"
+  sha256 "e65409aea407082df3e84c702ea264374cbdb40f818b70ca5ae96bc3d2d5511c"
 
   url "https://github.com/Sucukdeluxe/tabgecko-releases/releases/download/v#{version}/TabGecko-#{version}-mac-arm64.dmg",
       verified: "github.com/Sucukdeluxe/tabgecko-releases/"
