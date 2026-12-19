@@ -41,7 +41,7 @@ The macOS build is not currently Apple-notarized. If macOS Gatekeeper blocks the
 xattr -dr com.apple.quarantine /Applications/TabGecko.app
 ```
 
-Browser kernels (Chromium and Firefox) are downloaded and verified inside TabGecko after launch.
+Browser kernels (Chromium and Firefox) are downloaded and verified inside TabGecko after launch. On Windows x64 and macOS (Apple silicon), Chromium 160.0.8195.45-r1 is the latest stable build and the default for new Chromium profiles. Existing profiles and explicit version choices stay unchanged. Chromium 159.0.8154.113-r2 and Firefox 153.9.0-r22 (ESR) are also available.
 
 ## Links
 
