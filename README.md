@@ -1,6 +1,6 @@
 # Homebrew Tap for TabGecko
 
-Official Homebrew Cask tap for **[TabGecko](https://tabgecko.com)** on macOS (Apple Silicon, macOS 13 Ventura or newer).
+Official Homebrew Cask tap for **[TabGecko](https://tabgecko.com/go/github-homebrew)** on macOS (Apple Silicon, macOS 13 Ventura or newer).
 
 ## Install
 
@@ -45,8 +45,8 @@ Browser kernels (Chromium and Firefox) are downloaded and verified inside TabGec
 
 ## Links
 
-- Website: https://tabgecko.com
-- Documentation: https://tabgecko.com/documentation/
+- Website: https://tabgecko.com/go/github-homebrew
+- Documentation: https://tabgecko.com/go/github-homebrew?to=docs
 - Releases & SHA256SUMS: https://github.com/Sucukdeluxe/tabgecko-releases
 - MCP Server & Bridge: https://github.com/Sucukdeluxe/tabgecko-mcp
 - SDKs & OpenAPI: https://github.com/Sucukdeluxe/tabgecko-sdk
